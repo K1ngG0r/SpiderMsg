@@ -1,0 +1,20 @@
+[11:23:13] 📤 Отправляю: {"publicKey":"SPIDERMSG_PUBLIC_KEY_08a19a65d3e643feb842529009a94e9d","Method":0,"Body":"{\u0022Username\u0022:\u0022Kinggor\u0022,\u0022Password\u0022:\u0022testPassword\u0022}"}
+[11:23:13] 📥 Получил: {"Code":0,"Body":"/9X64kmaa7V4IaoA\u002BkEWCNzE0u6ExRYxaG\u002Bcyei/YqM="}
+[11:23:13] 📤 Отправляю: {"publicKey":"SPIDERMSG_PUBLIC_KEY_08a19a65d3e643feb842529009a94e9d","Method":4,"Body":"{\u0022SessionKey\u0022:\u0022/9X64kmaa7V4IaoA\\u002BkEWCNzE0u6ExRYxaG\\u002Bcyei/YqM=\u0022,\u0022Type\u0022:0}"}
+[11:23:14] 📥 Получил: {"Code":0,"Body":"adc27861-d2b7-40ed-9f8e-045f33e8ea16"}
+[11:23:14] 📤 Отправляю: {"publicKey":"SPIDERMSG_PUBLIC_KEY_08a19a65d3e643feb842529009a94e9d","Method":0,"Body":"{\u0022ServerIp\u0022:\u0022127.0.0.1\u0022,\u0022ServerPort\u0022:7000,\u0022AccountId\u0022:\u0022adc27861-d2b7-40ed-9f8e-045f33e8ea16\u0022}"}
+[11:23:14] 📥 Получил: {"Code":0,"Body":"Q5vhSMVtJIl1hPYLq50GLc\u002BvYKspzKVA6KA36RVRPHw="}
+[11:23:35] 📤 Отправляю: {"publicKey":"SPIDERMSG_PUBLIC_KEY_08a19a65d3e643feb842529009a94e9d","Method":1,"Body":"{\u0022SessionKey\u0022:\u0022Q5vhSMVtJIl1hPYLq50GLc\\u002BvYKspzKVA6KA36RVRPHw=\u0022,\u0022Settings\u0022:{\u0022Name\u0022:\u0022asdasda\u0022,\u0022Description\u0022:\u0022\u0022,\u0022Picture\u0022:null}}"}
+[11:23:35] 📥 Получил: {"Code":1,"Body":"An error occurred while saving the entity changes. See the inner exception for details."}
+[11:24:01] 📤 Отправляю: {"publicKey":"SPIDERMSG_PUBLIC_KEY_08a19a65d3e643feb842529009a94e9d","Method":1,"Body":"{\u0022SessionKey\u0022:\u0022Q5vhSMVtJIl1hPYLq50GLc\\u002BvYKspzKVA6KA36RVRPHw=\u0022,\u0022Settings\u0022:{\u0022Name\u0022:\u0022asdasda\u0022,\u0022Description\u0022:\u0022\u0022,\u0022Picture\u0022:null}}"}
+[11:24:01] 📥 Получил: {"Code":1,"Body":"An error occurred while saving the entity changes. See the inner exception for details."}
+[11:24:02] 📤 Отправляю: {"publicKey":"SPIDERMSG_PUBLIC_KEY_08a19a65d3e643feb842529009a94e9d","Method":1,"Body":"{\u0022SessionKey\u0022:\u0022Q5vhSMVtJIl1hPYLq50GLc\\u002BvYKspzKVA6KA36RVRPHw=\u0022,\u0022Settings\u0022:{\u0022Name\u0022:\u0022asdasda\u0022,\u0022Description\u0022:\u0022\u0022,\u0022Picture\u0022:null}}"}
+[11:24:02] 📥 Получил: {"Code":1,"Body":"An error occurred while saving the entity changes. See the inner exception for details."}
+[11:24:12] 📤 Отправляю: {"publicKey":"SPIDERMSG_PUBLIC_KEY_08a19a65d3e643feb842529009a94e9d","Method":0,"Body":"{\u0022Username\u0022:\u0022Kinggor\u0022,\u0022Password\u0022:\u0022testPassword\u0022}"}
+[11:24:12] 📥 Получил: {"Code":0,"Body":"9dRbNnoFd13B3h429P4oEss0w3nk4AWvXqGRpx8Ro7Y="}
+[11:24:12] 📤 Отправляю: {"publicKey":"SPIDERMSG_PUBLIC_KEY_08a19a65d3e643feb842529009a94e9d","Method":4,"Body":"{\u0022SessionKey\u0022:\u00229dRbNnoFd13B3h429P4oEss0w3nk4AWvXqGRpx8Ro7Y=\u0022,\u0022Type\u0022:0}"}
+[11:24:12] 📥 Получил: {"Code":0,"Body":"adc27861-d2b7-40ed-9f8e-045f33e8ea16"}
+[11:24:12] 📤 Отправляю: {"publicKey":"SPIDERMSG_PUBLIC_KEY_08a19a65d3e643feb842529009a94e9d","Method":0,"Body":"{\u0022ServerIp\u0022:\u0022127.0.0.1\u0022,\u0022ServerPort\u0022:7000,\u0022AccountId\u0022:\u0022adc27861-d2b7-40ed-9f8e-045f33e8ea16\u0022}"}
+[11:24:12] 📥 Получил: {"Code":0,"Body":"M74GVLBYeY5wzAkkkFZ374P2d041bkFi1LEfrqhIGkU="}
+[11:25:08] 📤 Отправляю: {"publicKey":"SPIDERMSG_PUBLIC_KEY_08a19a65d3e643feb842529009a94e9d","Method":1,"Body":"{\u0022SessionKey\u0022:\u0022M74GVLBYeY5wzAkkkFZ374P2d041bkFi1LEfrqhIGkU=\u0022,\u0022Settings\u0022:{\u0022Name\u0022:\u0022asdad\u0022,\u0022Description\u0022:\u0022\u0022,\u0022Picture\u0022:null}}"}
+[11:25:08] 📥 Получил: {"Code":1,"Body":"An error occurred while saving the entity changes. See the inner exception for details."}
